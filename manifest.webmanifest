@@ -1,0 +1,10 @@
+{
+  "name": "ALGO Live Scanner",
+  "short_name": "ALGO Scanner",
+  "lang": "ar",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#080d18",
+  "description": "ماسح تقاطعات RSI Stochastic لأسواق Binance Spot USDT"
+}
